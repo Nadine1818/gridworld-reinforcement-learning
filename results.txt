@@ -26,7 +26,7 @@ Final policy after 5 iterations:
     ↑   ←   ↑   ↑   ↑
     ↑   ←   ←   ↑   ↑
     ↑   ←   ←   ↑   ↑
-Same policy as value iteration: True
+Same policy as value iteration (tied actions count as same): True
 Largest value difference: 1.3e-11
 
 ===== R1 = 10, R2 = 100 =====
@@ -56,7 +56,7 @@ Final policy after 4 iterations:
     →   ↑   ↑   ↑   ↑
     ↑   ↑   ↑   ↑   ↑
     ↑   ↑   ↑   ↑   ↑
-Same policy as value iteration: True
+Same policy as value iteration (tied actions count as same): True
 Largest value difference: 4.2e-11
 
 ===== R1 = 1, R2 = 10 =====
@@ -86,7 +86,7 @@ Final policy after 4 iterations:
     ↓   ←   ←   ←   ←
     ↓   ←   ←   ←   ←
     ↓   ←   ←   ←   ←
-Same policy as value iteration: True
+Same policy as value iteration (tied actions count as same): True
 Largest value difference: 1.6e-12
 
 ===== R1 = 10, R2 = 15 =====
@@ -116,5 +116,5 @@ Final policy after 5 iterations:
     ↓   ←   ←   ←   ←
     ↓   ←   ←   ←   ←
     ↓   ←   ←   ←   ←
-Same policy as value iteration: True
+Same policy as value iteration (tied actions count as same): True
 Largest value difference: 2.8e-11
